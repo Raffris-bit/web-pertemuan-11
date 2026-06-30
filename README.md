@@ -1,4 +1,4 @@
-# TUGAS PEMROGRAMAN WEB 2 - PERTEMUAN 10
+# TUGAS PEMROGRAMAN WEB 2 - PERTEMUAN 11
 
 ## 1. Halaman Dashboard
 ![Halaman Dashboard](ss-testing/dashboard.png)
